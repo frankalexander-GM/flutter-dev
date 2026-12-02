@@ -52,7 +52,6 @@ BLOCKED_SUFFIXES = (
     ".key",
 )
 
-
 class DevPlayHandler(SimpleHTTPRequestHandler):
     server_version = "DevPlay"
     sys_version = ""
@@ -121,7 +120,6 @@ class DevPlayHandler(SimpleHTTPRequestHandler):
 
         return True
 
-
 def main() -> None:
     parser = argparse.ArgumentParser(description="Servidor estático de DevPlay")
     parser.add_argument("--directory", default="build/web")
@@ -147,7 +145,6 @@ def main() -> None:
         pass
     finally:
         server.server_close()
-
 
 if __name__ == "__main__":
     main()
